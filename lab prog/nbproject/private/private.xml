@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/asm/Documents/NetBeansProjects/lab%20prog/src/Views/Login.fxml</file>
+            <file>file:/C:/Users/asm/Documents/NetBeansProjects/lab%20prog/src/DAO/OrganizationDAO.java</file>
+            <file>file:/C:/Users/asm/Documents/NetBeansProjects/lab%20prog/src/style/style.css</file>
+            <file>file:/C:/Users/asm/Documents/NetBeansProjects/lab%20prog/src/Models/Organization.java</file>
+            <file>file:/C:/Users/asm/Documents/NetBeansProjects/lab%20prog/src/Controllers/LoginController.java</file>
+            <file>file:/C:/Users/asm/Documents/NetBeansProjects/lab%20prog/src/Config/DBConnection.java</file>
+            <file>file:/C:/Users/asm/Documents/NetBeansProjects/lab%20prog/src/test/TestConnection.java</file>
+            <file>file:/C:/Users/asm/Documents/NetBeansProjects/lab%20prog/src/Models/User.java</file>
+            <file>file:/C:/Users/asm/Documents/NetBeansProjects/lab%20prog/src/Models/Family.java</file>
+            <file>file:/C:/Users/asm/Documents/NetBeansProjects/lab%20prog/src/Models/AidDistribution.java</file>
+            <file>file:/C:/Users/asm/Documents/NetBeansProjects/lab%20prog/src/DAO/UserDAO.java</file>
+            <file>file:/C:/Users/asm/Documents/NetBeansProjects/lab%20prog/src/DAO/FamilyDAO.java</file>
+            <file>file:/C:/Users/asm/Documents/NetBeansProjects/lab%20prog/src/DAO/AidDistributionDAO.java</file>
+            <file>file:/C:/Users/asm/Documents/NetBeansProjects/lab%20prog/src/util/Session.java</file>
+            <file>file:/C:/Users/asm/Documents/NetBeansProjects/lab%20prog/src/Views/AdminDashboard.fxml</file>
+            <file>file:/C:/Users/asm/Documents/NetBeansProjects/lab%20prog/src/Controllers/AdminDashboardController.java</file>
+            <file>file:/C:/Users/asm/Documents/NetBeansProjects/lab%20prog/src/Views/CoordinatorDashboard.fxml</file>
+            <file>file:/C:/Users/asm/Documents/NetBeansProjects/lab%20prog/src/Controllers/CoordinatorDashboardController.java</file>
+            <file>file:/C:/Users/asm/Documents/NetBeansProjects/lab%20prog/src/Views/FamilyManagement.fxml</file>
+            <file>file:/C:/Users/asm/Documents/NetBeansProjects/lab%20prog/src/Controllers/FamilyManagementController.java</file>
+            <file>file:/C:/Users/asm/Documents/NetBeansProjects/lab%20prog/src/Views/AidDistribution.fxml</file>
+            <file>file:/C:/Users/asm/Documents/NetBeansProjects/lab%20prog/src/Controllers/AidDistributionController.java</file>
+            <file>file:/C:/Users/asm/Documents/NetBeansProjects/lab%20prog/src/Views/UserManagement.fxml</file>
+            <file>file:/C:/Users/asm/Documents/NetBeansProjects/lab%20prog/src/Controllers/UserManagementController.java</file>
+            <file>file:/C:/Users/asm/Documents/NetBeansProjects/lab%20prog/src/Views/OrganizationManagement.fxml</file>
+            <file>file:/C:/Users/asm/Documents/NetBeansProjects/lab%20prog/src/Controllers/OrganizationManagementController.java</file>
+            <file>file:/C:/Users/asm/Documents/NetBeansProjects/lab%20prog/src/Views/ChangePassword.fxml</file>
+            <file>file:/C:/Users/asm/Documents/NetBeansProjects/lab%20prog/src/Controllers/ChangePasswordController.java</file>
+            <file>file:/C:/Users/asm/Documents/NetBeansProjects/lab%20prog/src/Views/Profile.fxml</file>
+            <file>file:/C:/Users/asm/Documents/NetBeansProjects/lab%20prog/src/Controllers/ProfileController.java</file>
+            <file>file:/C:/Users/asm/Documents/NetBeansProjects/lab%20prog/src/App/Main.java</file>
+        </group>
+    </open-files>
+</project-private>

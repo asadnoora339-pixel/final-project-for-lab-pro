@@ -1,0 +1,95 @@
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane prefHeight="700.0"
+            prefWidth="1000.0"
+            xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="Controllers.CoordinatorDashboardController">
+
+    <top>
+        <MenuBar>
+            <menus>
+                <Menu text="File">
+                    <items>
+                        <MenuItem text="🚪 Exit" onAction="#exitSystem"/>
+                    </items>
+                </Menu>
+
+                <Menu text="Format">
+                    <items>
+                        <Menu text="Font Size">
+                            <items>
+                                <MenuItem text="Small" onAction="#smallFont"/>
+                                <MenuItem text="Medium" onAction="#mediumFont"/>
+                                <MenuItem text="Large" onAction="#largeFont"/>
+                            </items>
+                        </Menu>
+
+                        <Menu text="Font Family">
+                            <items>
+                                <MenuItem text="Arial" onAction="#arialFont"/>
+                                <MenuItem text="Tahoma" onAction="#tahomaFont"/>
+                                <MenuItem text="Verdana" onAction="#verdanaFont"/>
+                            </items>
+                        </Menu>
+
+                        <SeparatorMenuItem/>
+                        <MenuItem text="Dark Theme" onAction="#darkTheme"/>
+                        <MenuItem text="Light Theme" onAction="#lightTheme"/>
+                    </items>
+                </Menu>
+
+                <Menu text="Help">
+                    <items>
+                        <MenuItem text="ℹ About App" onAction="#aboutApp"/>
+                    </items>
+                </Menu>
+            </menus>
+        </MenuBar>
+    </top>
+
+    <center>
+        <VBox fx:id="rootBox" spacing="20">
+            <padding>
+                <Insets top="20" right="20" bottom="20" left="20"/>
+            </padding>
+
+            <Label text="COORDINATOR DASHBOARD"
+                   styleClass="title-label"/>
+
+            <Label fx:id="lblWelcome"
+                   text="Welcome Coordinator"/>
+
+            <HBox spacing="20">
+                <VBox spacing="10" styleClass="dashboard-card">
+                    <Label text="Total Families"/>
+                    <Label fx:id="lblTotalFamilies" text="0"/>
+                </VBox>
+
+                <VBox spacing="10" styleClass="dashboard-card">
+                    <Label text="Served By My Organization"/>
+                    <Label fx:id="lblServedFamilies" text="0"/>
+                </VBox>
+
+                <VBox spacing="10" styleClass="dashboard-card">
+                    <Label text="Not Served Families"/>
+                    <Label fx:id="lblNotServedFamilies" text="0"/>
+                </VBox>
+            </HBox>
+
+            <HBox spacing="15">
+                <Button text="Families" onAction="#openFamilies"/>
+                <Button text="Aid Distribution" onAction="#openAidDistribution"/>
+                <Button text="Profile" onAction="#openProfile"/>
+                <Button text="Change Password" onAction="#openChangePassword"/>
+                <Button text="Logout" onAction="#logout"/>
+            </HBox>
+
+            <TableView fx:id="tableFamilies"
+                       prefHeight="400"/>
+        </VBox>
+    </center>
+
+</BorderPane>

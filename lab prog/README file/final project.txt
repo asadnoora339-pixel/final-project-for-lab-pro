@@ -1,0 +1,57 @@
+System Overview
+
+GHADS (Humanitarian Aid Distribution System) is a desktop-based management system developed to help humanitarian organizations manage aid distribution operations efficiently. The system allows administrators to manage beneficiaries, aid records, donations, and distribution tracking in an organized and secure way.
+
+Purpose of the System
+
+The purpose of this project is to simplify and digitalize the process of humanitarian aid management. The system reduces manual paperwork, improves tracking accuracy, and helps organizations distribute aid fairly and efficiently.
+
+Problem the System Solves
+
+Many humanitarian organizations still rely on manual methods to track beneficiaries and aid distributions. This can lead to:
+
+Data duplication
+Difficulty tracking beneficiaries
+Human errors
+Slow reporting and management processes
+
+GHADS solves these issues by providing:
+
+Centralized database management
+Automated aid tracking
+Beneficiary management
+Secure admin login system
+Easy-to-use graphical interface
+Technologies Used
+
+The project was developed using the following technologies:
+
+Java
+JavaFX
+FXML
+CSS
+MySQL
+JDBC
+Apache NetBeans IDE
+Architecture Pattern
+
+The project follows the MVC (Model-View-Controller) architecture pattern:
+
+Model: Handles database operations and business logic
+View: JavaFX/FXML graphical user interfaces
+Controller: Connects the user interface with the application logic
+
+This architecture improves:
+
+Code organization
+Maintainability
+Scalability
+Separation of concerns
+Main Features
+Admin authentication and login
+Beneficiary management
+Aid distribution management
+Donation tracking
+Search and filtering
+Database integration using MySQL
+User-friendly graphical interface

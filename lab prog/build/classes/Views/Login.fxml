@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="Controllers.LoginController">
+
+    <top>
+        <MenuBar>
+            <menus>
+                <Menu text="File">
+                    <items>
+                        <MenuItem text="Exit" onAction="#exitSystem"/>
+                    </items>
+                </Menu>
+
+                <Menu text="Format">
+                    <items>
+                        <Menu text="Font Size">
+                            <items>
+                                <MenuItem text="Small" onAction="#smallFont"/>
+                                <MenuItem text="Medium" onAction="#mediumFont"/>
+                                <MenuItem text="Large" onAction="#largeFont"/>
+                            </items>
+                        </Menu>
+
+                        <Menu text="Font Family">
+                            <items>
+                                <MenuItem text="Arial" onAction="#arialFont"/>
+                                <MenuItem text="Tahoma" onAction="#tahomaFont"/>
+                                <MenuItem text="Verdana" onAction="#verdanaFont"/>
+                            </items>
+                        </Menu>
+
+                        <SeparatorMenuItem/>
+
+                        <MenuItem text="Dark Theme" onAction="#darkTheme"/>
+                        <MenuItem text="Light Theme" onAction="#lightTheme"/>
+                    </items>
+                </Menu>
+
+                <Menu text="Help">
+                    <items>
+                        <MenuItem text="About App" onAction="#aboutApp"/>
+                    </items>
+                </Menu>
+            </menus>
+        </MenuBar>
+    </top>
+
+    <center>
+        <VBox fx:id="rootBox"
+              alignment="CENTER"
+              spacing="15"
+              prefWidth="500"
+              prefHeight="400"
+              style="-fx-background-color: white;">
+
+            <padding>
+                <Insets top="40" right="40" bottom="40" left="40"/>
+            </padding>
+
+            <Label text="GHADS Login"
+                   style="-fx-font-size: 28px; -fx-font-weight: bold;"/>
+
+            <TextField fx:id="txtUsername"
+                       promptText="Username"
+                       maxWidth="280"/>
+
+            <PasswordField fx:id="txtPassword"
+                           promptText="Password"
+                           maxWidth="280"/>
+
+            <Button text="Login"
+                    onAction="#login"
+                    prefWidth="120"/>
+
+        </VBox>
+    </center>
+
+</BorderPane>

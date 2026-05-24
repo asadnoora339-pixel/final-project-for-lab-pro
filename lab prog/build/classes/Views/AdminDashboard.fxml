@@ -1,0 +1,149 @@
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane prefHeight="700.0"
+            prefWidth="1150.0"
+            xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="Controllers.AdminDashboardController">
+
+    <top>
+        <MenuBar>
+            <menus>
+
+                <Menu text="File">
+                    <items>
+                        <MenuItem text="🚪 Exit"
+                                  onAction="#exitSystem"/>
+                    </items>
+                </Menu>
+
+                <Menu text="Format">
+                    <items>
+                        <Menu text="Font Size">
+                            <items>
+                                <MenuItem text="Small" onAction="#smallFont"/>
+                                <MenuItem text="Medium" onAction="#mediumFont"/>
+                                <MenuItem text="Large" onAction="#largeFont"/>
+                            </items>
+                        </Menu>
+
+                        <Menu text="Font Family">
+                            <items>
+                                <MenuItem text="Arial" onAction="#arialFont"/>
+                                <MenuItem text="Tahoma" onAction="#tahomaFont"/>
+                                <MenuItem text="Verdana" onAction="#verdanaFont"/>
+                            </items>
+                        </Menu>
+
+                        <SeparatorMenuItem/>
+                        <MenuItem text="Dark Theme" onAction="#darkTheme"/>
+                        <MenuItem text="Light Theme" onAction="#lightTheme"/>
+                    </items>
+                </Menu>
+
+                <Menu text="Help">
+                    <items>
+                        <MenuItem text="ℹ About App"
+                                  onAction="#aboutApp"/>
+                    </items>
+                </Menu>
+
+            </menus>
+        </MenuBar>
+    </top>
+
+    <center>
+
+        <VBox fx:id="rootBox"
+              spacing="20">
+
+            <padding>
+                <Insets top="20"
+                        right="20"
+                        bottom="20"
+                        left="20"/>
+            </padding>
+
+            <Label text="ADMIN DASHBOARD"
+                   styleClass="title-label"/>
+
+            <HBox spacing="15">
+
+                <VBox spacing="10"
+                      styleClass="dashboard-card">
+
+                    <Label text="Organizations"/>
+                    <Label fx:id="lblOrganizations"
+                           text="0"/>
+
+                </VBox>
+
+                <VBox spacing="10"
+                      styleClass="dashboard-card">
+
+                    <Label text="Users"/>
+                    <Label fx:id="lblUsers"
+                           text="0"/>
+
+                </VBox>
+
+                <VBox spacing="10"
+                      styleClass="dashboard-card">
+
+                    <Label text="Families"/>
+                    <Label fx:id="lblFamilies"
+                           text="0"/>
+
+                </VBox>
+
+                <VBox spacing="10"
+                      styleClass="dashboard-card">
+
+                    <Label text="Served Families"/>
+                    <Label fx:id="lblServedFamilies"
+                           text="0"/>
+
+                </VBox>
+
+                <VBox spacing="10"
+                      styleClass="dashboard-card">
+
+                    <Label text="Not Served Families"/>
+                    <Label fx:id="lblNotServedFamilies"
+                           text="0"/>
+
+                </VBox>
+
+            </HBox>
+
+            <HBox spacing="15">
+
+                <Button text="Users"
+                        onAction="#openUsers"/>
+
+                <Button text="Organizations"
+                        onAction="#openOrganizations"/>
+
+                <Button text="Families"
+                        onAction="#openFamilies"/>
+
+                <Button text="Aid Distribution"
+                        onAction="#openAidDistribution"/>
+
+                <Button text="Change Password"
+                        onAction="#openChangePassword"/>
+
+                <Button text="Logout"
+                        onAction="#logout"/>
+
+            </HBox>
+
+            <TableView fx:id="tableUsers"
+                       prefHeight="400"/>
+
+        </VBox>
+
+    </center>
+
+</BorderPane>

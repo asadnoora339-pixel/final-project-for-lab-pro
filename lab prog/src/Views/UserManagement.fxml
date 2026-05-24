@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane prefHeight="750.0"
+            prefWidth="1100.0"
+            xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="Controllers.UserManagementController">
+
+    <top>
+        <MenuBar>
+            <menus>
+                <Menu text="File">
+                    <items>
+                        <MenuItem text="Back" onAction="#goBack"/>
+                        <MenuItem text="🚪 Exit" onAction="#exitSystem"/>
+                    </items>
+                </Menu>
+
+                <Menu text="Format">
+                    <items>
+                        <Menu text="Font Size">
+                            <items>
+                                <MenuItem text="Small" onAction="#smallFont"/>
+                                <MenuItem text="Medium" onAction="#mediumFont"/>
+                                <MenuItem text="Large" onAction="#largeFont"/>
+                            </items>
+                        </Menu>
+
+                        <Menu text="Font Family">
+                            <items>
+                                <MenuItem text="Arial" onAction="#arialFont"/>
+                                <MenuItem text="Tahoma" onAction="#tahomaFont"/>
+                                <MenuItem text="Verdana" onAction="#verdanaFont"/>
+                            </items>
+                        </Menu>
+
+                        <SeparatorMenuItem/>
+                        <MenuItem text="Dark Theme" onAction="#darkTheme"/>
+                        <MenuItem text="Light Theme" onAction="#lightTheme"/>
+                    </items>
+                </Menu>
+
+                <Menu text="Help">
+                    <items>
+                        <MenuItem text="ℹ About App" onAction="#aboutApp"/>
+                    </items>
+                </Menu>
+            </menus>
+        </MenuBar>
+    </top>
+
+    <center>
+        <VBox fx:id="rootBox" spacing="15">
+            <padding>
+                <Insets top="20" right="20" bottom="20" left="20"/>
+            </padding>
+
+            <Label text="USER MANAGEMENT" styleClass="title-label"/>
+
+            <HBox spacing="25">
+                <GridPane hgap="15" vgap="15">
+                    <Label text="Full Name:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                    <TextField fx:id="txtFullName" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                    <Label text="Username:" GridPane.rowIndex="0" GridPane.columnIndex="2"/>
+                    <TextField fx:id="txtUsername" GridPane.rowIndex="0" GridPane.columnIndex="3"/>
+
+                    <Label text="Password:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                    <PasswordField fx:id="txtPassword" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                    <Label text="Email:" GridPane.rowIndex="1" GridPane.columnIndex="2"/>
+                    <TextField fx:id="txtEmail" GridPane.rowIndex="1" GridPane.columnIndex="3"/>
+
+                    <Label text="Role:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                    <ComboBox fx:id="cmbRole" prefWidth="180" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+                    <Label text="Organization:" GridPane.rowIndex="2" GridPane.columnIndex="2"/>
+                    <ComboBox fx:id="cmbOrganization" prefWidth="220" GridPane.rowIndex="2" GridPane.columnIndex="3"/>
+
+                    <Label text="Photo Path:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+                    <TextField fx:id="txtPhoto" editable="false" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+                    <Button text="Choose Photo" onAction="#choosePhoto" GridPane.rowIndex="3" GridPane.columnIndex="2"/>
+                </GridPane>
+
+                <VBox spacing="8">
+                    <Label text="User Photo"/>
+                    <ImageView fx:id="imgUser"
+                               fitWidth="130"
+                               fitHeight="130"
+                               preserveRatio="true"
+                               smooth="true"
+                               style="-fx-border-color: #1f5fd6; -fx-border-width: 2; -fx-background-color: white;"/>
+                </VBox>
+            </HBox>
+
+            <HBox spacing="10">
+                <Button text="Add" onAction="#addUser"/>
+                <Button text="Update" onAction="#updateUser"/>
+                <Button text="Delete" onAction="#deleteUser"/>
+                <Button text="Reset" onAction="#resetFields"/>
+                <Button text="Show / Refresh" onAction="#loadUsers"/>
+            </HBox>
+
+            <TableView fx:id="tableUsers" prefHeight="450"/>
+        </VBox>
+    </center>
+</BorderPane>
